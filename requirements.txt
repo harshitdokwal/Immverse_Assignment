@@ -1,0 +1,9 @@
+faster-whisper
+openai-whisper
+transformers
+torchaudio
+torch
+jiwer
+psutil
+pandas
+tqdm
